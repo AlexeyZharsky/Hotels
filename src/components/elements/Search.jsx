@@ -13,7 +13,7 @@ const Search = ({ setProducts, data }) => {
             newProducts: filteredProducts.filter(item => item.isNew)
         });
         console.log(state);
-    }, [state]);
+    }, [state, data, setProducts]);
 
     
     return (
